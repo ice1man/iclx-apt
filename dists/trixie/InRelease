@@ -5,8 +5,8 @@ Origin: ICLX
 Label: ICLX
 Suite: stable
 Codename: trixie
-Date: Sat, 28 Nov 2026 04:12:37 UTC
-Valid-Until: Mon, 28 Dec 2026 04:12:37 UTC
+Date: Mon, 30 Nov 2026 11:56:05 UTC
+Valid-Until: Wed, 30 Dec 2026 11:56:05 UTC
 Architectures: amd64 arm64 riscv64 i386 armhf
 Components: main
 Description: ICLX (Ice Cube Labs) packages
@@ -60,10 +60,10 @@ SHA256:
  f19e2205b4ba749fdfb323f955f046327287df9ee20e6b0d3a3715cb03cfbb69 120 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQT0bbzExvmYzK1IVbgH8fEDIRnMzQUCawpUtQAKCRAH8fEDIRnM
-zW9tAPsFhmZ4blxUezIfKp/njhUZl4bXG+dkE74NliU5cMoc8QD/cLj4AVvKn14y
-dxM1ivu8V/0EduGz8jG9TLJi70xPNwWIdQQBFgoAHRYhBHz/2/eoaXEclzVTzVDR
-eefpXg+tBQJrClS1AAoJEFDReefpXg+tqgoBAP3qWLfdxBWMxovO0SajWIqUw9C0
-yhJZKFka/G7ZQF+0AQCqFONaOoohh5OZHEEMr7iQdtzTkDR6gpY1czqo4lY1AQ==
-=D9cZ
+iHUEARYKAB0WIQT0bbzExvmYzK1IVbgH8fEDIRnMzQUCaw1kVgAKCRAH8fEDIRnM
+zeuHAQDCnGZ1QuK587zZFZgMpjqPQ8IbbqiAEZKywEXTYYeI8AEAxCtvgk2TbMoz
+/WnWzUCsMOFmZw2/XDu18yQJ0gPPLwCIdQQBFgoAHRYhBHz/2/eoaXEclzVTzVDR
+eefpXg+tBQJrDWRWAAoJEFDReefpXg+tuzQBAID6L1qq+t3CzqSNzUn7iOoJflJ6
+LB0CxTjQ7yflImvxAP9rr0+atXvhSqL80YsX49a7H3nQxFrLAYqcYcOgnd6XBA==
+=FJaK
 -----END PGP SIGNATURE-----
