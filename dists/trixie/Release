@@ -2,8 +2,8 @@ Origin: ICLX
 Label: ICLX
 Suite: stable
 Codename: trixie
-Date: Mon, 07 Dec 2026 12:27:06 UTC
-Valid-Until: Wed, 06 Jan 2027 12:27:06 UTC
+Date: Mon, 07 Dec 2026 16:13:30 UTC
+Valid-Until: Wed, 06 Jan 2027 16:13:30 UTC
 Architectures: amd64 arm64 riscv64 i386 armhf
 Components: main
 Description: ICLX (Ice Cube Labs) packages
