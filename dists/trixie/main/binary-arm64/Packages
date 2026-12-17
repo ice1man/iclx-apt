@@ -38,3 +38,45 @@ Description: signing keys for the ICLX (Ice Cube Labs) apt repository
  /usr/share/keyrings/iclx-archive-keyring.gpg, so key rotations reach
  this machine through normal updates.
 
+Package: projector-control
+Version: 1.0.0
+Architecture: all
+Maintainer: Ice Cube Labs <ice@icecubelabs.xyz>
+Installed-Size: 140
+Depends: python3, python3-serial, iclx-archive-keyring
+Recommends: python3-tk
+Priority: optional
+Section: utils
+Filename: pool/main/p/projector-control/projector-control_1.0.0_all.deb
+Size: 45224
+SHA256: b131ed93c9383e8c5f2cdc454b034c88634c99c4fc0cc309703804d5b01ae8ac
+SHA1: f7018eb2594a66697e40049d5bc83ae4193454b3
+MD5sum: 6dbbda9bb4d262798a134cb382926f0d
+Description: Control projectors, TVs and displays over RS232
+ Window and command-line remote for projectors and displays on a serial port:
+ power, inputs, picture settings, menu keys and status. Devices are described
+ by editable JSON templates; built in are BenQ projectors, Sony VPL projectors
+ and BRAVIA TVs, Samsung MDC displays, Samsung Ex-Link TVs and SP projectors.
+ .
+ The window needs python3-tk; the command line (projector-control --help)
+ works without it.
+
+Package: projector-control-cardputer
+Version: 1.0.0
+Architecture: all
+Maintainer: Ice Cube Labs <ice@icecubelabs.xyz>
+Installed-Size: 56
+Depends: projector-control (= 1.0.0), python3-pil
+Priority: optional
+Section: utils
+Filename: pool/main/p/projector-control-cardputer/projector-control-cardputer_1.0.0_all.deb
+Size: 18068
+SHA256: 54c5350eaf5674c82f0084cc424be0dbde698cd001c3f2a7da53b4cbf9f5d22e
+SHA1: c49fb7a2d08e3b3578533925de4d46b30d8b5bc1
+MD5sum: 4c733223752ec85aad0e9fe5141b4def
+Description: Projector remote app for the M5Stack CardputerZero
+ Keyboard-driven Projector Control for the CardputerZero's 320x170 screen,
+ shown in its launcher as Projector. Uses the protocols and device templates
+ of projector-control. Install with --no-install-recommends to skip the
+ desktop window's Tk libraries, which the CardputerZero doesn't need.
+
