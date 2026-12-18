@@ -111,14 +111,14 @@ Architecture: arm64
 Depends: libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16t64 | libpng16-16, libjpeg62-turbo, zlib1g, libssl3t64 | libssl3, iclx-archive-keyring
 Priority: optional
 Section: utils
-Filename: pool/main/s/sendcard/sendcard_0.1.0-rev1_arm64.deb
-Size: 2429364
-SHA256: 8beac93cdb44058502549e6c6e1597276021664d6ecb71f49c9221abba0d42f2
-SHA1: 405e26461e0a05357e36b2468e59a71d9802c271
-MD5sum: 42a7d85fe0b5c85c87b49deaeb58f6df
+Filename: pool/main/s/sendcard/sendcard_0.1.1-rev1_arm64.deb
+Size: 2429574
+SHA256: 858cff96fe5d8eecb8318ec42170d511e80a690dd263d6ee419f9c2b392ea25d
+SHA1: b369ed5b0b62b6f3b37c91bdd3c912e73b3d3e9c
+MD5sum: 939d3a4198444f07245ef5109e0cc4d3
 Description: LocalSend-compatible file and text sharing for CardputerZero
 Homepage: https://apt.icecubelabs.xyz/
 Maintainer: Ice Cube Labs <ice@icecubelabs.xyz>
-Version: 0.1.0-rev1
+Version: 0.1.1-rev1
 Installed-Size: 4526
 
