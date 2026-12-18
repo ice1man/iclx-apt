@@ -19,19 +19,20 @@ Description: signing keys for the ICLX (Ice Cube Labs) apt repository
  this machine through normal updates.
 
 Package: projector-control
-Version: 1.0.1
+Version: 1.1.0
 Architecture: all
 Maintainer: Ice Cube Labs <ice@icecubelabs.xyz>
-Installed-Size: 172
+Installed-Size: 184
 Depends: python3, python3-serial, iclx-archive-keyring
 Recommends: python3-tk
+Homepage: https://apt.icecubelabs.xyz/
 Priority: optional
 Section: utils
-Filename: pool/main/p/projector-control/projector-control_1.0.1_all.deb
-Size: 49928
-SHA256: 013135af3347593bb17428aa45db1e7bf93fb6d924742771960f6aecb362ebd1
-SHA1: 77e53ab75d58d3fb1abd3e296e4a1d763765107f
-MD5sum: fcee25460ab46f707749c304e03d1a0f
+Filename: pool/main/p/projector-control/projector-control_1.1.0_all.deb
+Size: 53828
+SHA256: e480a310b08888a78afe6d7e01a89d28e1d1b787b25b6d8327c390cdc8aff083
+SHA1: d23a1ae3b6fda0daa6b31fc1b78532d63ebc4401
+MD5sum: 0b9a1a166679d485e2091e69c5f6668d
 Description: Control projectors, TVs and displays over RS232
  Window and command-line remote for projectors and displays on a serial port:
  power, inputs, picture settings, menu keys and status. Devices are described
@@ -43,21 +44,24 @@ Description: Control projectors, TVs and displays over RS232
  works without it.
 
 Package: projector-control-cardputer
-Version: 1.0.1
+Version: 1.1.0
 Architecture: all
 Maintainer: Ice Cube Labs <ice@icecubelabs.xyz>
-Installed-Size: 56
-Depends: projector-control (= 1.0.1), python3-pil
+Installed-Size: 196
+Depends: python3, python3-serial, python3-pil
+Recommends: iclx-archive-keyring
+Homepage: https://apt.icecubelabs.xyz/
 Priority: optional
 Section: utils
-Filename: pool/main/p/projector-control-cardputer/projector-control-cardputer_1.0.1_all.deb
-Size: 18104
-SHA256: 11b10fb4c3489abacc8d142dccf48eaf4fb6e298e77c20e83d6e4b6a69c6a4ca
-SHA1: 482c3bdde32b803041b88f85d200d2974505fd2c
-MD5sum: fc1e0dedcac9527f0f691ceca2de06a6
+Filename: pool/main/p/projector-control-cardputer/projector-control-cardputer_1.1.0_all.deb
+Size: 42568
+SHA256: 57c020c3922d14a0fcfd16644474acf28bdccdee45e8fe777e3e3bd1f56c0d80
+SHA1: 0003e596db07f3305da120e350585f82d706cc20
+MD5sum: 12737f6d29ec1e78cb9893cbf7da313a
 Description: Projector remote app for the M5Stack CardputerZero
- Keyboard-driven Projector Control for the CardputerZero's 320x170 screen,
- shown in its launcher as Projector. Uses the protocols and device templates
- of projector-control. Install with --no-install-recommends to skip the
- desktop window's Tk libraries, which the CardputerZero doesn't need.
+ Keyboard-driven remote for projectors, TVs and displays over RS232, made for
+ the CardputerZero's 320x170 screen and shown in its launcher as Projector.
+ Power, inputs, picture settings, menu keys and status for BenQ, NEC and
+ InFocus projectors, Sony VPL projectors and BRAVIA TVs, and Samsung displays,
+ TVs and SP projectors. Connect the projector with a USB-to-RS232 adapter.
 
