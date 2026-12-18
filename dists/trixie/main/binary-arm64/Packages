@@ -19,19 +19,19 @@ Description: Retro cable-box shell for Tvheadend
  and system updates.
 
 Package: cardconnect
-Version: 0.1.3-1
+Version: 0.1.4-1
 Architecture: arm64
 Maintainer: Ice Cube Labs <ice@icecubelabs.xyz>
-Installed-Size: 3068
+Installed-Size: 3088
 Depends: iclx-archive-keyring
 Homepage: https://apt.icecubelabs.xyz/
 Priority: optional
 Section: utils
-Filename: pool/main/c/cardconnect/cardconnect_0.1.3-1_arm64.deb
-Size: 1264136
-SHA256: 713a273a70f6f3f8b6feb14c9345b5e3b701e38c82aa4bf7ea6574f37045b1ec
-SHA1: 3085de04cd300826bb743a87e56811055792f067
-MD5sum: 1d8bc82fa1350f8aff83d01005273153
+Filename: pool/main/c/cardconnect/cardconnect_0.1.4-1_arm64.deb
+Size: 1274396
+SHA256: 778743d651fb7afd5c682b17e0e3a6427206f736275f8687213e587169c40a97
+SHA1: cadacd1977bda8fad47ed5e4ac63d3293c7c68f7
+MD5sum: 3db3960ded515726c971b0017cf8f2f3
 Description: KDE Connect for the CardputerZero
  Pairs with the KDE Connect app on phones and desktops: notifications,
  SMS, clipboard, file sharing, media control, remote keyboard, battery,
