@@ -45,6 +45,7 @@ depends on it.
 | `cablebox` | Retro cable-box TV shell for Tvheadend: live TV, grid guide, DVR, HDMI-CEC remote, on-screen settings and updates. Boots straight into the TV interface on tty1, or opens in a window from a desktop. Source and docs: [github.com/ice1man/cablebox](https://github.com/ice1man/cablebox). | `sudo apt install cablebox` then `sudo systemctl enable --now cablebox cablebox-cec` |
 | `projector-control` | Remote for projectors, TVs and displays over RS232, as a desktop window and a command line: power, inputs, picture settings, menu keys and status for BenQ, NEC and InFocus projectors, Sony (VPL projectors and BRAVIA TVs) and Samsung (displays, TVs and SP projectors), from editable device templates. | `sudo apt install projector-control` |
 | `projector-control-cardputer` | The same remote as an app for the M5Stack CardputerZero, shown in its launcher as **Projector**. | `sudo apt install --no-install-recommends projector-control-cardputer` |
+| `sendcard` | LocalSend for the M5Stack CardputerZero: send and receive files, folders and text messages with the LocalSend apps on phones and computers on the same Wi-Fi. Shown in its launcher as **sendCard**. arm64 only. | `sudo apt install --no-install-recommends sendcard` |
 | `iclx-archive-keyring` | The repository's signing keys (step 3). | `sudo apt install iclx-archive-keyring` |
 
 ## Troubleshooting
