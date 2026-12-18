@@ -5,8 +5,8 @@ Origin: ICLX
 Label: ICLX
 Suite: stable
 Codename: trixie
-Date: Fri, 18 Dec 2026 14:31:01 UTC
-Valid-Until: Sun, 17 Jan 2027 14:31:01 UTC
+Date: Fri, 18 Dec 2026 14:39:10 UTC
+Valid-Until: Sun, 17 Jan 2027 14:39:10 UTC
 Architectures: amd64 arm64 riscv64 i386 armhf
 Components: main
 Description: ICLX (Ice Cube Labs) packages
@@ -14,8 +14,8 @@ MD5Sum:
  62ed5195763d0baedc66ff8fe124b4ce 3721 main/binary-amd64/Packages
  d9b28a114d0fb56b6b76f5fd5f5de69e 1678 main/binary-amd64/Packages.gz
  4a78d0bf3cfcd80e6f2ee5739c4dc3b1 120 main/binary-amd64/Release
- 60fa84c463f90ba59f52c86c61d42ca4 4383 main/binary-arm64/Packages
- f5a614c79a7feed0a91cbfbed626e3dc 1929 main/binary-arm64/Packages.gz
+ 6788dabfd0b51c47a353d906531544ba 5191 main/binary-arm64/Packages
+ 79b5b0c8fb4cea700bb757e705d404b2 2222 main/binary-arm64/Packages.gz
  bd31276d86f97d3e44c8fe3190c2246e 120 main/binary-arm64/Release
  de5f6eff74d8268d845758809afc215b 3725 main/binary-riscv64/Packages
  c3ce121ea5434319fdd2e946edcb2a4d 1682 main/binary-riscv64/Packages.gz
@@ -30,8 +30,8 @@ SHA1:
  c905ce482642f0b4bf80359c803eee674fb85211 3721 main/binary-amd64/Packages
  dae6d2b6d03a25beee7cab3c2494b7ad0586b7a0 1678 main/binary-amd64/Packages.gz
  66e2578e14432d6d1a3aabb9510c85dc49cd69ed 120 main/binary-amd64/Release
- 2800f9a94593b1e8dbf77f1a3e8fdcbb14f401c6 4383 main/binary-arm64/Packages
- ac99f13e69d06ca9295cd2f4dcaab6f1088aa1ed 1929 main/binary-arm64/Packages.gz
+ 3d81cca024fd1f97bba9c33966916c75a6e62484 5191 main/binary-arm64/Packages
+ e6e0ccca78d6d4fef95a6bfe1ed86b002161d6e6 2222 main/binary-arm64/Packages.gz
  00fbad818f5b897533d1b1b8f465c94de3bfbf23 120 main/binary-arm64/Release
  eefd0046f7252cbc85892043c345731a9ef6b011 3725 main/binary-riscv64/Packages
  54a5a634c1b18147d5f56b3f089d3ee0a85dec4b 1682 main/binary-riscv64/Packages.gz
@@ -46,8 +46,8 @@ SHA256:
  5f143fa731448a738d488d14ed9db3aadf3c4fb2c81999b32adfc6ca250f0a1b 3721 main/binary-amd64/Packages
  2431ddae5e7df497da3057b3afbaab9b445972e7992e36b4c4bbfde703efd4bf 1678 main/binary-amd64/Packages.gz
  bf829ce48c4b92e134a5f9601ac9b4095c97db61da67b19f25607b6a975ee4c0 120 main/binary-amd64/Release
- 99623d5701c59376f7ed78eb08bb1bdecc8960436637ba07211cc5de6a8a8dbe 4383 main/binary-arm64/Packages
- e9bf5962bc492382c1ee850e41cf08addb7019eef32fae4858173272f4de949d 1929 main/binary-arm64/Packages.gz
+ aaefedc26ddd1ba05a401f6160f9f6b0d5f0219dd5ac123c5a372f073a660f6b 5191 main/binary-arm64/Packages
+ 38ddfd212cd3a52272e1feb51ede4573108c75810f89bc3cd7fc6bb80b385d83 2222 main/binary-arm64/Packages.gz
  624d397ca47bad39c4f6f96e2dc2dc5840966a08e31ef9e7e48425e2360c1ec2 120 main/binary-arm64/Release
  007b4b5a99786fb8de0bc3a919a15fd07bf757acedc245015e160af6db2404ee 3725 main/binary-riscv64/Packages
  b5cb545c442bd034d2eeb2228415e5b6f10ca574c8d57498ad793e8f59c61472 1682 main/binary-riscv64/Packages.gz
@@ -60,10 +60,10 @@ SHA256:
  f19e2205b4ba749fdfb323f955f046327287df9ee20e6b0d3a3715cb03cfbb69 120 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQT0bbzExvmYzK1IVbgH8fEDIRnMzQUCayVDpQAKCRAH8fEDIRnM
-zVGQAQC6kKVFTQ4v+avFZOmovWsPFfAZHf4AyiEiSwmmfN5xBwEAhojqA1KdItgF
-w13ocWUgd2FvN7YgjDF3CTcLYUdPoQ6IdQQBFgoAHRYhBHz/2/eoaXEclzVTzVDR
-eefpXg+tBQJrJUOlAAoJEFDReefpXg+tqXAA/0Ba33C8Wx1iWFXuCtfpIqZc329H
-a53XdPwlIkyT9jatAQDQZJVQOQI3i0TJk36e70v7zkgQsB4t8lbwoa5m2Tu6Dw==
-=3nAw
+iHUEARYKAB0WIQT0bbzExvmYzK1IVbgH8fEDIRnMzQUCayVFjgAKCRAH8fEDIRnM
+zbt8AQDeLjTPdB6CJh1r3wktqP5ytGuA0mGZulog6uycdTe2qgEAiZv/LmeoI2ic
+F+xJULwOES6UA+UbCRmr6xxHk/JI9wGIdQQBFgoAHRYhBHz/2/eoaXEclzVTzVDR
+eefpXg+tBQJrJUWOAAoJEFDReefpXg+tw2kBAIYrHLQdPVPhMpc6YktRn+q+JhAp
+Cx39/wQN8vbJuJ20AQC0kX6OyjA0VTH69AK+znhJ9+HyN1Rr7Ed7uKOQfXaCBA==
+=toAg
 -----END PGP SIGNATURE-----
